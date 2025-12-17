@@ -1,0 +1,44 @@
+.page { display:block; }
+
+/* Lightbox */
+#lightbox {
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.9);
+  z-index:1000;
+  text-align:center;
+}
+#lightbox img {
+  max-width:80%;
+  max-height:80%;
+  margin-top:80px;
+  border-radius:8px;
+}
+.nav-btn {
+  position:absolute;
+  top:45%;
+  font-size:35px;
+  color:white;
+  cursor:pointer;
+  padding:10px;
+}
+#prev { left:20px; }
+#next { right:20px; }
+
+/* FAQ */
+.q {
+  background:#0d6efd;
+  padding:12px;
+  color:white;
+  margin-bottom:5px;
+  border-radius:5px;
+  cursor:pointer;
+}
+.a {
+  display:none;
+  padding:12px;
+  border-left:4px solid #0d6efd;
+  background:white;
+  margin-bottom:10px;
+}

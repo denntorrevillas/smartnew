@@ -1,0 +1,11 @@
+[2025-11-27 15:24:39] EMAIL FAILED: Mailer Error: Invalid address:  (to): 000
+[2025-11-27 15:28:49] EMAIL FAILED: Mailer Error: SMTP Error: data not accepted. SMTP server error: DATA END command failed Detail: Service unavailable - try again later
+ SMTP code: 451 Additional SMTP info: 4.7.1
+[2025-11-27 15:38:42] EMAIL FAILED: Mailer Error: SMTP Error: data not accepted. SMTP server error: DATA END command failed Detail: Disabled by user from hPanel
+ SMTP code: 554 Additional SMTP info: 5.7.1
+[2025-11-27 15:39:09] EMAIL FAILED: SMTP Error: data not accepted. SMTP server error: DATA END command failed Detail: Disabled by user from hPanel
+ SMTP code: 554 Additional SMTP info: 5.7.1
+[2025-11-27 15:42:10] EMAIL FAILED: SMTP Error: data not accepted. SMTP server error: DATA END command failed Detail: Disabled by user from hPanel
+ SMTP code: 554 Additional SMTP info: 5.7.1
+[2025-11-27 15:49:01] EMAIL FAILED: SMTP Error: data not accepted. SMTP server error: DATA END command failed Detail: Disabled by user from hPanel
+ SMTP code: 554 Additional SMTP info: 5.7.1

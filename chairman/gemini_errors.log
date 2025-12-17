@@ -1,0 +1,761 @@
+2025-11-25 10:24:01 - HTTP Code: 400 | Raw Response: {
+  "error": {
+    "code": 400,
+    "message": "API key expired. Please renew the API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key expired. Please renew the API key."
+      }
+    ]
+  }
+}
+
+2025-11-25 10:24:52 - HTTP Code: 404 | Raw Response: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:26:10 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:26:12 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1,
+    "candidatesTokenCount": 9,
+    "totalTokenCount": 140,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1
+      }
+    ],
+    "thoughtsTokenCount": 130
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "LHYlacHhCL-Svr0PuPzpsQI"
+}
+
+2025-11-25 10:26:25 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:26:25 - Model: gemini-2.5-flash | HTTP: 400 | Raw: {
+  "error": {
+    "code": 400,
+    "message": "API key expired. Please renew the API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "API key expired. Please renew the API key."
+      }
+    ]
+  }
+}
+
+2025-11-25 10:34:13 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:34:15 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hi there! How can I help you today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1,
+    "candidatesTokenCount": 10,
+    "totalTokenCount": 105,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1
+      }
+    ],
+    "thoughtsTokenCount": 94
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "DnglafjdNqv31e8Pi5THkQo"
+}
+
+2025-11-25 10:34:23 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:34:26 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am a large language model, trained by Google."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 3,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 292,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3
+      }
+    ],
+    "thoughtsTokenCount": 278
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "GXglaeGqMpGovr0PoL-FiAY"
+}
+
+2025-11-25 10:34:33 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:34:36 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am a large language model, trained by Google."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 4,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 402,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4
+      }
+    ],
+    "thoughtsTokenCount": 387
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "I3glacWZPKqpvr0Prsi1gQQ"
+}
+
+2025-11-25 10:34:51 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:34:54 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I am a large language model, trained by Google."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 4,
+    "candidatesTokenCount": 11,
+    "totalTokenCount": 328,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4
+      }
+    ],
+    "thoughtsTokenCount": 313
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "NnglaZPjFOKlvr0PlJz18AI"
+}
+
+2025-11-25 10:35:08 - Model: gemini-3.0-pro | HTTP: 404 | Raw: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-3.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+2025-11-25 10:35:16 - Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The **Philippines** is an archipelagic country located in Southeast Asia, specifically in the western Pacific Ocean.\n\nHere's a breakdown of what defines it:\n\n1.  **Geography:** It is an archipelago consisting of over 7,640 islands, though about 2,000 are inhabited. These islands are broadly categorized into three main geographical divisions: Luzon, Visayas, and Mindanao. It's known for its stunning natural beauty, including diverse landscapes of mountains, volcanoes, beaches, and rich biodiversity.\n\n2.  **Capital & Major Cities:** Its capital city is Manila, and the largest city by population is Quezon City, both part of Metro Manila.\n\n3.  **People & Culture:** The inhabitants are known as **Filipinos**. The culture is a unique blend of indigenous traditions, strong Spanish colonial influences (over 300 years), and American influences (nearly 50 years). This is reflected in its language, religion, cuisine, and arts.\n\n4.  **Language:** The official languages are **Filipino** (which is based on Tagalog) and **English**. Many regional languages and dialects are also spoken across the archipelago.\n\n5.  **Religion:** The Philippines is predominantly **Christian**, with Roman Catholicism being the largest denomination, a direct legacy of Spanish colonization. It is one of only two predominantly Catholic countries in Asia (the other being East Timor).\n\n6.  **History:** It has a rich and complex history marked by pre-colonial indigenous kingdoms, over three centuries of Spanish colonial rule, a brief period of American sovereignty, and Japanese occupation during World War II, before gaining full independence in 1946.\n\n7.  **Economy:** It has a developing market economy, driven by sectors such as agriculture, industry (manufacturing, electronics), and services (tourism, business process outsourcing, remittances from overseas Filipino workers).\n\nIn essence, the Philippines is a vibrant nation characterized by its diverse geography, rich history, unique blend of cultures, and the warm hospitality of its people."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7,
+    "candidatesTokenCount": 422,
+    "totalTokenCount": 1404,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7
+      }
+    ],
+    "thoughtsTokenCount": 975
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "S3glaY7WOPjt1e8Pj-K7kQY"
+}
+
+2025-11-25 10:40:27 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello Chairman,\n\nHow can I assist you today with the SmartDocumentor OJT Management System? I'm ready to help with any reports, data analysis, or SQL queries you might need."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 762,
+    "candidatesTokenCount": 40,
+    "totalTokenCount": 871,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 762
+      }
+    ],
+    "thoughtsTokenCount": 69
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "gnklabm2OJSB1e8PheCIiAY"
+}
+
+2025-11-25 10:40:37 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "To find the number of students in an ongoing batch:\n\n```sql\nSELECT\n    COUNT(s.student_id) AS NumberOfStudentsInOngoingBatch\nFROM\n    student s\nJOIN\n    batch b ON s.batch_id = b.batch_id\nWHERE\n    b.status = 'Ongoing';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 767,
+    "candidatesTokenCount": 70,
+    "totalTokenCount": 916,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 767
+      }
+    ],
+    "thoughtsTokenCount": 79
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "jXklaaeSIIGj1e8P49rYsQc"
+}
+
+2025-11-25 10:40:58 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**SQL for Pending Leave Requests (All Time - Date Column Missing)**\n\n```sql\nSELECT\n    lr.id AS leave_request_id,\n    s.firstname,\n    s.lastname,\n    s.section,\n    lr.type AS leave_type,\n    lr.reason\nFROM\n    leave_requests lr\nJOIN\n    student s ON lr.student_id = s.student_id\nWHERE\n    lr.status = 'Pending';\n```\n\n**Explanation:**\nThe current `leave_requests` table schema (`id, student_id, type, reason, status`) does not include a `request_date` column. Therefore, filtering for \"this week\" is not possible with the existing data. The query above will show all leave requests that are currently in 'Pending' status, regardless of when they were submitted.\n\n**Recommendation:**\nTo enable filtering by submission date (e.g., \"this week\", \"last month\"), it is highly recommended to add a `request_date` column to the `leave_requests` table."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 766,
+    "candidatesTokenCount": 227,
+    "totalTokenCount": 1615,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 766
+      }
+    ],
+    "thoughtsTokenCount": 622
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "onklafylI4q-vr0Pqb7h4AI"
+}
+
+2025-11-25 10:41:36 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Understood. I cannot provide a live, exact number without access to your current database. However, I can provide the SQL query that would give you the exact count for any specific metric you need.\n\nFor example, if you wanted the **total number of active students**, the exact number (if I could query your database) would be the result of this query:\n\n```sql\nSELECT COUNT(*) FROM student WHERE status = 'Active';\n```\n\nPlease specify what exact number you are looking for, and I will provide the corresponding SQL."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 773,
+    "candidatesTokenCount": 110,
+    "totalTokenCount": 2718,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 773
+      }
+    ],
+    "thoughtsTokenCount": 1835
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "x3klaaD3M_udosUPzcCIkQY"
+}
+
+2025-11-25 10:41:52 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "To get the number of students in section 'B', use this SQL query:\n\n```sql\nSELECT COUNT(student_id) AS NumberOfStudentsInSectionB\nFROM student\nWHERE section = 'B';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 767,
+    "candidatesTokenCount": 45,
+    "totalTokenCount": 843,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 767
+      }
+    ],
+    "thoughtsTokenCount": 31
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "2HklabqaKJGovr0PoL-FiAY"
+}
+
+2025-11-25 10:42:16 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Here's the count of students in the database:\n\n```sql\nSELECT COUNT(student_id) AS total_students FROM student;\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 776,
+    "candidatesTokenCount": 31,
+    "totalTokenCount": 833,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 776
+      }
+    ],
+    "thoughtsTokenCount": 26
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "8HklafvaJ5upvr0PqpyYmAI"
+}
+
+2025-11-25 10:45:59 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "The `leave_requests` table in the current schema does not include a `request_date` or `created_at` column, which is essential to filter requests by \"this week.\"\n\nTo get all pending leave requests, you can use the following query:\n\n```sql\nSELECT\n    lr.id,\n    s.firstname,\n    s.lastname,\n    lr.type,\n    lr.reason,\n    lr.status\nFROM\n    leave_requests lr\nJOIN\n    student s ON lr.student_id = s.student_id\nWHERE\n    lr.status = 'Pending';\n```\n\n**Actionable Insight:**\nTo accurately answer \"Pending leave requests this week,\" please consider adding a `request_date` (DATETIME or DATE) column to the `leave_requests` table. Once added, the query could be:\n\n```sql\nSELECT\n    lr.id,\n    s.firstname,\n    s.lastname,\n    lr.type,\n    lr.reason,\n    lr.status,\n    lr.request_date -- Assuming this column is added\nFROM\n    leave_requests lr\nJOIN\n    student s ON lr.student_id = s.student_id\nWHERE\n    lr.status = 'Pending'\n    AND YEARWEEK(lr.request_date, 1) = YEARWEEK(CURDATE(), 1); -- Filters for the current week (Monday start)\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 767,
+    "candidatesTokenCount": 311,
+    "totalTokenCount": 2463,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 767
+      }
+    ],
+    "thoughtsTokenCount": 1385
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "znolaYPkOYWD0-kP6puTwQs"
+}
+
+2025-11-25 10:48:47 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I cannot provide the exact number of pending leave requests *this week* because the `leave_requests` table schema does not include a `created_at` or `request_date` column.\n\nHowever, I can give you the **total number of all currently pending leave requests**:\n\n```sql\nSELECT COUNT(*)\nFROM leave_requests\nWHERE status = 'Pending';\n```\n\n**Recommendation:** To enable filtering by date, please consider adding a `created_at` (DATETIME) column to the `leave_requests` table."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 758,
+    "candidatesTokenCount": 112,
+    "totalTokenCount": 1182,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 758
+      }
+    ],
+    "thoughtsTokenCount": 312
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "dnslabC1L9a2vr0Pm7CGsQc"
+}
+
+2025-11-25 10:49:51 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**SQL Query:**\n\n```sql\nSELECT COUNT(*) AS pending_leave_requests\nFROM leave_requests\nWHERE status = 'Pending';\n```\n\n**Explanation:**\nThis query counts all entries in the `leave_requests` table where the `status` is 'Pending', giving you the total number of leave requests awaiting approval."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 756,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 864,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 756
+      }
+    ],
+    "thoughtsTokenCount": 39
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "t3slabRfzZCixQ-Ht6ixBw"
+}
+
+2025-11-25 10:50:08 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "To count students in ongoing batches:\n\n```sql\nSELECT\n    COUNT(s.student_id) AS total_students_in_ongoing_batch\nFROM\n    student s\nJOIN\n    batch b ON s.batch_id = b.batch_id\nWHERE\n    b.status = 'Ongoing';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 757,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 882,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 757
+      }
+    ],
+    "thoughtsTokenCount": 56
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "yHslaa3AB9rCvr0Pl97W4AI"
+}
+
+2025-11-25 10:50:37 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Here is the SQL query to calculate the percentage of ongoing students over completed students:\n\n```sql\nSELECT\n    (\n        (SELECT COUNT(s.student_id)\n         FROM student s\n         JOIN batch b ON s.batch_id = b.batch_id\n         WHERE b.status = 'Ongoing' AND s.status = 'Active')\n    ) * 100.0 / NULLIF(\n        (SELECT COUNT(s.student_id)\n         FROM student s\n         JOIN batch b ON s.batch_id = b.batch_id\n         WHERE b.status = 'Completed' AND s.status = 'Active'), 0\n    ) AS percentage_ongoing_over_completed;\n```\n\n**Explanation:**\nThis query first counts all 'Active' students belonging to 'Ongoing' batches. Then, it counts all 'Active' students belonging to 'Completed' batches. Finally, it divides the count of ongoing students by the count of completed students and multiplies by 100 to get the percentage. `NULLIF` is used to prevent division by zero if there are no completed students."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 760,
+    "candidatesTokenCount": 240,
+    "totalTokenCount": 2026,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 760
+      }
+    ],
+    "thoughtsTokenCount": 1026
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "5XsladWmHIq-vr0Pqb7h4AI"
+}
+
+2025-11-25 10:51:01 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```sql\nSELECT *\nFROM student\nWHERE student_id = 8220831;\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 762,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 826,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 762
+      }
+    ],
+    "thoughtsTokenCount": 39
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "_XslafjxBMXEvr0P1bnskAY"
+}
+
+2025-11-25 10:51:32 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Here is a comprehensive query to retrieve all available information for student 8220831 across all related tables.\n\n```sql\nSELECT\n    s.*,\n    b.batch_year, b.status AS batch_status, b.required_hours,\n    ad.assigned_id, ad.doc_id, ad.status AS assigned_doc_status, ad.file_path, ad.staff_feedback, ad.chairman_feedback,\n    d.documentName, d.docsType, d.deadline,\n    da.duty_id, da.date AS attendance_date, da.amIn, da.amOut, da.pmIn, da.pmOut, da.hoursRendered,\n    wj.journal_id, wj.weekNo, wj.journal, wj.status AS journal_status, wj.feedback AS journal_feedback,\n    cs.company_supervisor_id, cs.status AS company_supervisor_link_status,\n    c.company_name, c.barangay, c.municipality, c.province AS company_province, c.email AS company_email, c.status AS company_status,\n    sup.firstName AS supervisor_firstName, sup.lastName AS supervisor_lastName, sup.email AS supervisor_email, sup.status AS supervisor_status,\n    lr.id AS leave_request_id, lr.type AS leave_type, lr.reason AS leave_reason, lr.status AS leave_status,\n    cert.cert_id, cert.image AS certificate_image, cert.status AS certificate_status\nFROM\n    student s\nLEFT JOIN\n    batch b ON s.batch_id = b.batch_id\nLEFT JOIN\n    assigned_docs ad ON s.student_id = ad.student_id\nLEFT JOIN\n    docs d ON ad.doc_id = d.doc_id\nLEFT JOIN\n    daily_attendance da ON s.student_id = da.student_id\nLEFT JOIN\n    weeklyjournal wj ON s.student_id = wj.student_id\nLEFT JOIN\n    company_supervisor cs ON s.student_id = cs.student_id\nLEFT JOIN\n    company c ON cs.company_id = c.company_id\nLEFT JOIN\n    supervisor sup ON cs.supervisor_id = sup.supervisor_id\nLEFT JOIN\n    leave_requests lr ON s.student_id = lr.student_id\nLEFT JOIN\n    certificates cert ON s.student_id = cert.student_id\nWHERE\n    s.student_id = 8220831;\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 768,
+    "candidatesTokenCount": 580,
+    "totalTokenCount": 1928,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 768
+      }
+    ],
+    "thoughtsTokenCount": 580
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "HHwlaaTvCMCd1e8Pl_6QiAY"
+}
+
+2025-11-25 10:52:17 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "To find out how many assigned documents Denn Carlisle has:\n\n```sql\nSELECT\n  COUNT(ad.assigned_id)\nFROM student AS s\nJOIN assigned_docs AS ad\n  ON s.student_id = ad.student_id\nWHERE\n  s.firstname = 'Denn' AND s.lastname = 'Carlisle';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 763,
+    "candidatesTokenCount": 74,
+    "totalTokenCount": 906,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 763
+      }
+    ],
+    "thoughtsTokenCount": 69
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "SXwlaf_qCoGj1e8P49rYsQc"
+}
+
+2025-11-25 10:52:20 Model: gemini-2.5-flash | HTTP: 200 | Raw: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```sql\nSELECT\n  COUNT(ad.assigned_id)\nFROM student AS s\nJOIN assigned_docs AS ad\n  ON s.student_id = ad.student_id\nWHERE\n  s.firstname = 'Denn' AND s.lastname = 'Carlisle';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 763,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 896,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 763
+      }
+    ],
+    "thoughtsTokenCount": 71
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "THwlaf-MI-OIvr0PsZWpoAs"
+}
+
